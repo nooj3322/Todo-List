@@ -1,0 +1,31 @@
+.inputBox {
+  display: flex;
+  gap: 10px;
+}
+
+.inputField { 
+  flex: 1;
+  padding: 12px;
+  border: 2px solid #ddd;
+  border-radius: 8px;
+  outline: none;
+  font-size: 16px;
+}
+
+.inputField:focus {
+  border-color: #4f46e5;
+}
+
+.addBtn {
+  border: none;
+  padding: 12px 20px;
+  background:green;
+  color: white;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: .3s;
+}
+
+.addBtn:hover {
+  transform: scale(1.05);
+}
